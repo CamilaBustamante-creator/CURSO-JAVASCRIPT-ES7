@@ -7,4 +7,9 @@ function calcularDescuento(precio, porcentajeDescuento){
     let precioFinal = precio - descuento;
     return `El precio final es ${precioFinal}`;
 }
-console.log(calcularDescuento(250000, 20));
+const producto1 = calcularDescuento(100000, 10);
+const producto2 = calcularDescuento(250000, 20);
+const producto3 = calcularDescuento(80000, 5);
+console.log(`El precio final del producto 1 es: $${producto1}`);
+console.log(`El precio final del producto 2 es: $${producto2}`);
+console.log(`El precio final del producto 3 es: $${producto3}`);
