@@ -8,6 +8,7 @@ import {
     calcularTotalesPorCategoria,
     filtrarGastosPorCategoria,
 } from "./analizador.js";
+
 validarGastos(gastos);
 console.log("=== Análisis de Gastos ===");
 console.log("\n GASTOS REGISTRADOS:");
